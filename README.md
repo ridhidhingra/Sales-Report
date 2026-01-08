@@ -45,9 +45,3 @@ This project demonstrates practical skills in Power BI, including data modeling,
 and interactive dashboard design. 
 It is suitable for real-world business analysis and data analyst portfolio presentation.
 
-
-
-
-
-
-This project demonstrates practical skills in Power BI, including data modeling, DAX measures, and interactive dashboard design. It is suitable for real-world business analysis and data analyst portfolio presentation.
